@@ -1,0 +1,4 @@
+customer_segment,order_count,total_sales,avg_margin_pct,late_delivery_rate_pct
+Consumer,93504,19095790,10.9,54.8
+Corporate,54789,11168407,10.9,54.7
+Home Office,32226,6520538,10.6,55.1

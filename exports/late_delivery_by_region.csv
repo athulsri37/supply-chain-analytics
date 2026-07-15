@@ -1,0 +1,24 @@
+order_region,market,order_count,late_delivery_rate_pct,avg_delay_days
+Central Africa,Africa,1677,58.0,0.64
+South Asia,Pacific Asia,7731,56.3,0.60
+East Africa,Africa,1852,55.9,0.57
+South of  USA ,USCA,4045,55.8,0.58
+Western Europe,Europe,27109,55.8,0.60
+Eastern Europe,Europe,3920,55.7,0.58
+East of USA,USCA,6915,55.7,0.58
+Southeast Asia,Pacific Asia,9539,55.5,0.56
+Central Asia,Pacific Asia,553,55.3,0.65
+West Asia,Pacific Asia,6009,55.3,0.57
+US Center ,USCA,5887,55.2,0.59
+Central America,LATAM,28341,54.8,0.56
+North Africa,Africa,3232,54.5,0.55
+Southern Europe,Europe,9431,54.4,0.52
+South America,LATAM,14935,54.3,0.56
+Eastern Asia,Pacific Asia,7280,54.3,0.57
+Oceania,Pacific Asia,10148,54.0,0.56
+Northern Europe,Europe,9792,54.0,0.55
+West of USA ,USCA,7993,54.0,0.56
+Southern Africa,Africa,1157,53.3,0.48
+Caribbean,LATAM,8318,53.1,0.55
+West Africa,Africa,3696,52.8,0.55
+Canada,USCA,959,48.8,0.39

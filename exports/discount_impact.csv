@@ -1,0 +1,5 @@
+discount_bucket,order_count,avg_margin_pct
+0% (no discount),10028,12.7
+1-10%,80230,11.6
+11-20%,70203,10.1
+21-30%,20058,9.2
